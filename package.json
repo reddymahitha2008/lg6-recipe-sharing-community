@@ -1,0 +1,47 @@
+{
+  "name": "lg6-recipe-sharing-community",
+  "version": "2.0.0",
+  "description": "LG-6 Recipe Sharing Community REST API - Dual-Phase Backend (SQLite & MongoDB)",
+  "main": "src/phase1-sqlite/server.js",
+  "scripts": {
+    "start": "node src/phase1-sqlite/server.js",
+    "start:sqlite": "node src/phase1-sqlite/server.js",
+    "dev:sqlite": "nodemon src/phase1-sqlite/server.js",
+    "seed:sqlite": "node src/phase1-sqlite/database/seed.js",
+    "start:mongo": "node src/phase2-mongodb/server.js",
+    "dev:mongo": "nodemon src/phase2-mongodb/server.js",
+    "seed:mongo": "node src/phase2-mongodb/database/seed.js",
+    "test:sqlite": "node --test tests/phase1-sqlite.test.js",
+    "test:mongo": "node --test tests/phase2-mongodb.test.js",
+    "test": "node --test tests/phase1-sqlite.test.js tests/phase2-mongodb.test.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "sqlite",
+    "mongodb",
+    "mongoose",
+    "jwt",
+    "rest-api",
+    "recipe-sharing"
+  ],
+  "author": "Team LG-6 (Leela Syamala, Mahitha, Rohit Reddy, V. Yashwanth Reddy, Akhilesh, Sri Hari)",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4",
+    "nodemon": "^3.1.9",
+    "supertest": "^7.0.0"
+  }
+}
