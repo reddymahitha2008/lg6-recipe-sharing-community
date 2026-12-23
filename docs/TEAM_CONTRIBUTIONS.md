@@ -1,6 +1,6 @@
 # Team Contributions & Resource Ownership (LG-6)
 
-> Note: Each team member is responsible for reviewing, testing, and committing changes under their own GitHub account.
+> Note: Each team member is responsible for reviewing, testing, and committing changes under their own GitHub account. For step-by-step code walkthroughs and viva prep for every member, see [MEMBER_VIVA_GUIDE.md](MEMBER_VIVA_GUIDE.md).
 
 | # | Team Member | Assigned Resources / Modules | Key Files (Phase 1 & Phase 2) |
 |---|---|---|---|
